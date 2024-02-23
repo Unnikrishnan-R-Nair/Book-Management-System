@@ -1,0 +1,37 @@
+{% extends 'bookapp/base.html' %}
+
+{% load static %}
+
+{% block 'title' %} Add {% endblock %}
+
+{% block 'main-content' %}
+
+<div class="container book-add">
+    <div class="row">
+        <div class="col-md-2 col-lg-3"></div>
+        <div class="col-12 col-md-8 col-lg-6 " style="margin-bottom: 95px;">
+            <div class="p-2 shadow rounded-1 bg-body-secondary border border-2 mt-5">
+                <div class="text-end">
+                    <a href="{% url 'book-list' %}" class="btn btn-secondary rounded-5 shadow close-btn">X</a>
+                </div>
+                <form action="" method="post" enctype="multipart/form-data">
+    
+                    {% csrf_token %}
+    
+                        {{form.as_p}}
+                    
+                    <div class="text-center">
+                        <button class="btn btn-primary px-4 shadow">ADD</button>
+                    </div>
+                    
+    
+                </form>
+           
+            </div>
+
+        </div>
+        <div class="col-md-2 col-lg-3"></div>
+    </div>
+</div>
+
+{% endblock %}

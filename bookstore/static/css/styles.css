@@ -1,0 +1,90 @@
+
+.navbar {
+    min-width: 350px;
+    
+}
+
+.navbar ul .nav-link {
+    background-color: gray;
+    color: white;
+    width: 110px;
+    margin: 8px;
+    padding: 5px 30px;
+    text-align: center;
+}
+
+.navbar ul .nav-link.active {
+    background-color: rgb(50, 50, 50);
+    color: white;
+    
+}
+
+
+/* book add */
+
+.book-add  form p #id_genre {
+    text-transform: uppercase;
+}
+
+.book-add form {
+    padding: 10px;
+    margin-top: -20px;
+}
+
+.book-add .close-btn {
+    margin: 10px;
+}
+
+/* book list */
+
+.book-list .card-body a {
+
+    margin-top: 8px;
+    margin-right: 7px;
+}
+
+.book-list .card-body p.card-text {
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+    
+    .card {
+        width: 20rem;
+        margin-inline: auto;
+    }
+}
+
+/* book details */
+
+
+.book-detail .card img {
+    height: 400px;
+    width: 370px;
+    
+}
+.book-detail .card .col-sm {
+    padding: 10px;
+}
+
+.book-detail .card-body .card-title {
+    margin-bottom: 15px;
+}
+
+.book-detail .card-body p.card-text {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.book-detail .card-body p.card-text:nth-of-type(2) {
+    font-size: 15px;
+}
+
+.book-detail .card-body p:nth-of-type(2) span.text-muted {
+    font-size: 17px;
+} 
+
+.book-detail a.btn {
+    margin-bottom: -40px;
+}

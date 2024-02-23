@@ -1,0 +1,41 @@
+
+{% extends 'bookapp/base.html' %}
+
+{% load static %}
+
+{% block 'title' %} Home {% endblock %}
+
+{% block 'main-content' %}
+
+<div class="container book-list">
+    <div class="row my-5">
+
+        {% for book in data %}
+
+            <div class="col col-md-6 col-lg-4 col-xl-3 justify-content-center">
+
+                <div class="card my-2 p-1 mx-sm-auto shadow" style="min-width: 17rem;">
+                    <img src="{{book.image.url}}" class="card-img-top p-1 rounded-1" alt="..." style="height: 300px;">
+                    <div class="card-body bg-body-tertiary">
+                      <h5 class="card-title text-capitalize text-primary-emphasis text-center mb-3"><span class="rounded border border-1 px-2 py-1 bg-body-secondary">{{book.title}}</span></h5>
+                      <div class="p-1 rounded-1" style="background-color: rgba(169, 170, 208, 0.415);">
+                          <p class="card-text mt-2 px-2 text-primary-emphasis"><span class="text-muted">Author</span> : {{book.author}}</p>
+                          <p class="card-text px-2 text-primary-emphasis"><span class="text-muted">Type</span> : {{book.genre}}</p>
+                          <p class="card-text px-2 text-primary-emphasis"><span class="text-muted">Price</span> : Rs. {{book.price}}</p>
+                          
+                        </div>
+                        <a href="{% url 'book-detail' book.id %}" class="btn btn-primary rounded shadow"><i class="fa-solid fa-eye"></i></a>
+                        <a href="{% url 'book-edit' book.id %}" class="btn btn-dark  rounded shadow"><i class="fa-solid fa-pen-to-square"></i></a>
+                        <a href="{% url 'book-delete' book.id %}" class="btn btn-danger  rounded shadow"><i class="fa-solid fa-trash"></i></a>
+                    </div>
+                  </div>
+
+            </div>
+        
+        {% endfor %}
+
+    </div>
+</div>
+
+{% endblock %}
+
