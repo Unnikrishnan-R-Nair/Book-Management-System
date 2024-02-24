@@ -42,6 +42,22 @@ footer {
     margin: 10px;
 }
 
+/* book edit */
+.book-edit  form p #id_genre {
+    text-transform: uppercase;
+}
+
+.book-edit form {
+    padding: 10px;
+    margin-top: -20px;
+}
+
+.book-edit .close-btn {
+    margin: 10px;
+}
+
+
+
 /* book list */
 
 .book-list .card-body a {
@@ -85,10 +101,14 @@ footer {
 .book-detail .card-body p.card-text {
     font-size: 17px;
     line-height: 1.5;
+    font-weight: 500;
 }
 
 .book-detail .card-body p.card-text:nth-of-type(2) {
     font-size: 17px;
+    min-height: 127.5px;
+    margin-bottom: 7px;
+    text-align: justify;
 }
 
 .book-detail .card-body p:nth-of-type(2) span.text-muted {
@@ -98,7 +118,7 @@ footer {
 .book-detail a.btn {
     position: absolute;
 
-    bottom: -25px;
+    bottom: 0px;
     right: 20px;
 }
 
@@ -119,7 +139,7 @@ footer {
 
 @media (max-width: 992px) {
     .book-detail a.btn {
-        bottom: 20px;
+        bottom: 5px;
     }
 }
 

@@ -6,22 +6,22 @@
 
 {% block 'main-content' %}
 
-<div class="container book-add">
+<div class="container book-edit">
     <div class="row">
         <div class="col-md-2 col-lg-3"></div>
         <div class="col-12 col-md-8 col-lg-6 " style="margin-bottom: 95px;">
-            <div class="shadow rounded-3 bg-body-secondary border border-2 mt-5">
+            <div class="shadow rounded-3 bg-body-secondary border border-2 mt-5 p-2">
                 <div class="text-end">
-                    <a href="{% url 'book-list' %}" class="btn btn-secondary rounded-5 shadow">X</a>
+                    <a href="{% url 'book-list' %}" class="btn btn-secondary rounded-5 shadow close-btn">X</a>
                 </div>
-                <form action="" method="post" enctype="multipart/form-data">
+                <form action="" method="post" enctype="multipart/form-data" >
     
                     {% csrf_token %}
     
                         {{form.as_p}}
                     
                     <div class="text-center">
-                        <button class="btn btn-primary px-4 shadow">ADD</button>
+                        <button type="submit" class="btn btn-primary px-4 shadow">EDIT</button>
                     </div>
                     
     
@@ -37,3 +37,8 @@
 
 {% endblock %}
 
+{% block script %}
+
+<script src="{% static 'js/edit_page.js' %}"></script>
+
+{% endblock %}

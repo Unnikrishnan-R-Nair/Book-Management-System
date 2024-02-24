@@ -55,7 +55,7 @@ class BookUpdateView(View):
 
         form = BookForm(instance=book_obj)
 
-        return render(request, 'bookapp/book_add.html', {'form': form})
+        return render(request, 'bookapp/book_edit.html', {'form': form})
     
     def post(self, request, *args, **kwargs):
 
