@@ -1,7 +1,14 @@
+body {
+    min-width: 320px;
+}
 
 .navbar {
-    min-width: 350px;
+    min-width: 320px;
     
+}
+
+footer {
+    min-width: 320px;
 }
 
 .navbar ul .nav-link {
@@ -58,6 +65,9 @@
 
 /* book details */
 
+.book-detail .card .card-body {
+    position: relative;
+}
 
 .book-detail .card img {
     height: 400px;
@@ -69,7 +79,7 @@
 }
 
 .book-detail .card-body .card-title {
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 .book-detail .card-body p.card-text {
@@ -78,7 +88,7 @@
 }
 
 .book-detail .card-body p.card-text:nth-of-type(2) {
-    font-size: 15px;
+    font-size: 17px;
 }
 
 .book-detail .card-body p:nth-of-type(2) span.text-muted {
@@ -86,5 +96,78 @@
 } 
 
 .book-detail a.btn {
-    margin-bottom: -40px;
+    position: absolute;
+
+    bottom: -25px;
+    right: 20px;
+}
+
+
+@media (min-width: 1400px) {
+    .book-detail .card img {
+        width: 95%;
+        margin-right: 15px;
+        
+    }
+}
+
+@media (max-width: 1200px) {
+    .book-detail a.btn {
+        bottom: 0px;
+    }
+}
+
+@media (max-width: 992px) {
+    .book-detail a.btn {
+        bottom: 20px;
+    }
+}
+
+@media (max-width: 769px) {
+
+    .book-detail .card {
+        width: 25rem;
+    }
+    .book-detail .card div {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .book-detail .card div div {
+        width: 100%;
+    }
+
+    .book-detail .card img {
+        width: 100%;
+    }
+
+
+    .book-detail a.btn {
+        bottom: 20px;
+    }
+}
+
+
+
+@media (max-width: 475px) {
+    .book-detail .card {
+        width: 90%;
+
+    }
+}
+
+@media (max-width: 375px) {
+
+    .book-detail .card {
+        width: 90%;
+        margin-inline: 5%;
+    }
+}
+
+@media (max-width: 320px) {
+    .book-detail .card {
+        width: 300px;
+        margin-inline: 0;
+    }
+
 }

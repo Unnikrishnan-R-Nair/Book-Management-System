@@ -14,12 +14,12 @@
     <link rel="stylesheet" href="{% static 'css/styles.css' %}">
 
 </head>
-<body style="background-color: rgba(208, 208, 208, 0.996);">
+<body style="background-color: rgb(230, 230, 230);">
 
     
     <nav class="navbar navbar-expand-lg" style="background-color: rgb(98, 85, 110);">
         <div class="container">
-          <a class="navbar-brand fw-bolder fs-4 border border-3 rounded-5 px-3 bg-secondary-subtle shadow" href="{% url 'book-list' %}"> <i class="fa-solid fa-book text-primary-emphasis"></i> <span class="text-danger">Book</span> <i>Store</i></a>
+          <a class="navbar-brand fw-bolder fs-4 border border-3 rounded-5 px-3 bg-secondary-subtle " href="{% url 'book-list' %}"> <i class="fa-solid fa-book text-primary-emphasis"></i> <span class="text-danger">Book</span> <i>Store</i></a>
           <button class="navbar-toggler mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon "></span>
           </button>
@@ -53,7 +53,7 @@
 
       <footer >
         <div class="text-center fixed-bottom fs-5 text-white" style="background-color: rgb(98, 85, 110);">
-            Copyright © | <b>Book <i>Store</i></b> 2023 - {% now "Y" %}
+            Copyright © | <b><span class="text-danger">Book</span> <i class="text-dark">Store</i></b> 2023 - {% now "Y" %}
         </div>
       </footer>
 </body>
