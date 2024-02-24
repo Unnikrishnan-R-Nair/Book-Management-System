@@ -3,13 +3,12 @@ body {
 }
 
 .navbar {
-    min-width: 320px;
+    position: relative;
+    
+    min-width: 345px;
     
 }
 
-footer {
-    min-width: 320px;
-}
 
 .navbar ul .nav-link {
     background-color: gray;
@@ -60,6 +59,27 @@ footer {
 
 /* book list */
 
+.carousel {
+    min-width: 345px;
+}
+
+.carousel .carousel-text-div {
+    position: absolute;
+    z-index: 5;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.558);
+    backdrop-filter: blur(7px);
+    padding: 10px 10px;
+    border-radius: 5px;
+    border: 2px solid grey;
+}
+
+.carousel .carousel-text-div h2{
+    display: inline-block;
+    margin-inline: 5px;
+}
+
 .book-list .card-body a {
 
     margin-top: 8px;
@@ -78,6 +98,17 @@ footer {
         margin-inline: auto;
     }
 }
+
+@media (max-width: 645px) {
+    .carousel .carousel-text-div h2 {
+        
+        display: block;
+        text-align: center;
+    }
+}
+
+
+
 
 /* book details */
 
