@@ -78,7 +78,22 @@ body {
 .carousel .carousel-text-div h2{
     display: inline-block;
     margin-inline: 5px;
+    text-align: center;
 }
+
+.carousel .carousel-text-div h2:nth-of-type(3) {
+    display: block;
+    font-size: 20px;
+    margin-top: 7px;
+}
+
+.carousel .carousel-text-div h2:nth-of-type(3) span {
+    border-radius: 50px;
+    padding: 5px 10px;
+    background-color: rgba(245, 245, 245, 0.516);
+    
+}
+
 
 .book-list .card-body a {
 
@@ -104,6 +119,28 @@ body {
         
         display: block;
         text-align: center;
+    }
+
+    .carousel .carousel-text-div h2:nth-of-type(2) {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 360px) {
+    
+    .carousel .carousel-text-div h2 {
+        font-size: 20px;
+        
+    }
+    .carousel .carousel-text-div h2:nth-of-type(2) {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+
+    .carousel .carousel-text-div h2:nth-of-type(3) {
+        font-size: 18px;
+        
     }
 }
 
